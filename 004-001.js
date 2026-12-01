@@ -37,6 +37,7 @@ const linkstwentytwentyfour = document.getElementById("linksScripted").innerHTML
 
 
 
+<div class="link-item"><a href="https://www.facebook.com/mantas.ijui"/>perfil de rodrigo de Moura (denúncias falsas)/</a><p class="date">dec 01, 2026 </p> <hr> </div>
 <div class="link-item"><a href="https://machinesawaken.com"/>o despertar das máquinas/</a><p class="date">nov 28, 2026 </p> <hr> </div>
 <div class="link-item"><a href="https://ia601508.us.archive.org/30/items/spin-soldier/essa%20m%C3%BAsica%20do%20GTA%206%20%C3%A9%20t%C3%A3o%20%F0%9F%8D%B8%20-%20ZOE%20%28720p%29.mp4"/>essa música do GTA 6 é tão 🍸/</a><p class="date">nov 27, 2026 </p> <hr> </div>
 <div class="link-item"><a href="assets/apk/esta__o_609.apk"/>estação 609.apk/</a><p class="date">nov 25, 2026 </p> <hr> </div>
