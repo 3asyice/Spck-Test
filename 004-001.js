@@ -36,7 +36,7 @@ const linkstwentytwentyfour = document.getElementById("linksScripted").innerHTML
 
 
 
-
+<div class="link-item"><a href="https://ia801003.us.archive.org/0/items/filmes-tyler/Manchester_A_Beira_Mar.ia.mp4"/>manchester a beira mar.mp4/</a><p class="date">dec 06, 2026 </p> <hr> </div>
 <div class="link-item"><a href="https://ia601508.us.archive.org/30/items/spin-soldier/snapinsta-1796101468023.mp4"/>rodrigo moura e suas falsas denúncias/</a><p class="date">dec 01, 2026 </p> <hr> </div>
 <div class="link-item"><a href="https://www.facebook.com/mantas.ijui"/>perfil de rodrigo de Moura (denúncias falsas)/</a><p class="date">dec 01, 2026 </p> <hr> </div>
 <div class="link-item"><a href="https://machinesawaken.com"/>o despertar das máquinas/</a><p class="date">nov 28, 2026 </p> <hr> </div>
