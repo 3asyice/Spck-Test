@@ -36,6 +36,7 @@ const linkstwentytwentyfour = document.getElementById("linksScripted").innerHTML
 
 
 
+<div class="link-item"><a href="assets/y/2026/dez/cardapio-da-semana.txt"/>cardápio da semana/</a><p class="date">dec 08, 2026 </p> <hr> </div>
 <div class="link-item"><a href="https://youtu.be/bGuRIAwcSBY?is=HtD5nhVadWB0w7Mo"/>rock brasileiro indie alternativo 1 hora/</a><p class="date">dec 06, 2026 </p> <hr> </div>
 <div class="link-item"><a href="https://ia801003.us.archive.org/0/items/filmes-tyler/Manchester_A_Beira_Mar.ia.mp4"/>manchester a beira mar.mp4/</a><p class="date">dec 06, 2026 </p> <hr> </div>
 <div class="link-item"><a href="https://ia601508.us.archive.org/30/items/spin-soldier/snapinsta-1796101468023.mp4"/>rodrigo moura e suas falsas denúncias/</a><p class="date">dec 01, 2026 </p> <hr> </div>
