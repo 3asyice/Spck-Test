@@ -36,6 +36,7 @@ const linkstwentytwentyfour = document.getElementById("linksScripted").innerHTML
 
 
 
+<div class="link-item"><a href="https://www.instagram.com/leydecinthia"/>leydecinthia (mulher de direita/bolsonarista)/</a><p class="date">dec 12, 2026 </p> <hr> </div>
 <div class="link-item"><a href="https://www.tokyvideo.com/br/video/deu-a-louca-nos-nazis-filme-completo-de-acao-dublado-em-portugues"/>deu a louca nos nazis/</a><p class="date">dec 11, 2026 </p> <hr> </div>
 <div class="link-item"><a href="assets/y/2026/dez/cardapio-da-semana.txt"/>cardápio da semana/</a><p class="date">dec 08, 2026 </p> <hr> </div>
 <div class="link-item"><a href="https://youtu.be/bGuRIAwcSBY?is=HtD5nhVadWB0w7Mo"/>rock brasileiro indie alternativo 1 hora/</a><p class="date">dec 06, 2026 </p> <hr> </div>
