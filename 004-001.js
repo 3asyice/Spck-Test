@@ -37,7 +37,7 @@ const linkstwentytwentyfour = document.getElementById("linksScripted").innerHTML
 
 
 
-
+<div class="link-item"><a href="assets/y/2026/dez/Gabriel_C_Santana.html"/>Sobre o Gabriel C. Santana/</a><p class="date">dec 25, 2026 </p> <hr> </div>
 <div class="link-item"><a href="https://www.tokyvideo.com/br/video/terror-drama-jogo-perigoso"/>Jogo Perigoso (Gerald's Game)/</a><p class="date">dec 22, 2026 </p> <hr> </div>
 <div class="link-item"><a href="http://www.609radio.site/page/2026/dez/perfil.html"/>guilherme_2k5 instagram secreto/</a><p class="date">dec 22, 2026 </p> <hr> </div>
 <div class="link-item"><a href="https://ia600709.us.archive.org/14/items/0-c0mputer-r6a0n9dom-files/Ritchie%20-%20Menina%20Veneno%20%28clipe%2C%201983%29.mp4"/>Menina Veneno - Ritchie (clipe 1983)/</a><p class="date">dec 15, 2026 </p> <hr> </div>

@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Sobre o Gabriel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  button, a.chip { min-height: 2.25rem; }
+  body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+</style>
+<style>
+  :root{
+    --bg:#f4f1ea; --bg2:#ece7db; --card:#fbf9f4; --ink:#22201c; --muted:#6d675c;
+    --line:#d8d0bf; --accent:#9a5b2e; --accent-soft:#efe3d3; --deep:#2b2620;
+    --quote-bg:#2b2620; --quote-ink:#f4ead9; --bar:#9a5b2e; --bar-soft:#d9c7ac;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#14120f; --bg2:#1b1813; --card:#1e1b16; --ink:#ece5d8; --muted:#a89d8b;
+      --line:#38322a; --accent:#d9a05b; --accent-soft:#2c2419; --deep:#ece5d8;
+      --quote-bg:#ece5d8; --quote-ink:#26221c; --bar:#d9a05b; --bar-soft:#4a3d2c;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important; animation:none!important} }
+  body{
+    margin:0; background:
+      radial-gradient(900px 500px at 85% -5%, var(--accent-soft), transparent 60%),
+      linear-gradient(180deg, var(--bg), var(--bg2));
+    color:var(--ink);
+    font-family:"Archivo", system-ui, -apple-system, sans-serif;
+    font-size:17px; line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  #progress{position:fixed; top:0; left:0; height:3px; width:0; background:var(--accent); z-index:50}
+  .wrap{max-width:760px; margin:0 auto; padding:28px 20px 72px}
+  .meta{display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center; color:var(--muted); font-size:13px; letter-spacing:.02em}
+  .meta .dot{width:7px;height:7px;border-radius:50%;background:var(--accent); display:inline-block}
+  h1{
+    font-family:"Newsreader", Georgia, serif; font-weight:500;
+    font-size:clamp(44px, 11vw, 76px); line-height:1.02; letter-spacing:-.01em;
+    margin:18px 0 14px;
+  }
+  h1 em{font-style:italic; color:var(--accent)}
+  .lead{
+    font-family:"Newsreader", Georgia, serif; font-size:clamp(20px,5.2vw,26px);
+    line-height:1.45; margin:0 0 8px; max-width:34em;
+  }
+  .lead strong{font-weight:600}
+  .sub{color:var(--muted); margin:0 0 26px; max-width:36em}
+  nav.chips{display:flex; flex-wrap:wrap; gap:8px; margin:0 0 30px}
+  a.chip{
+    display:inline-flex; align-items:center; padding:8px 14px; border:1px solid var(--line);
+    border-radius:999px; color:var(--ink); text-decoration:none; font-size:14px; font-weight:500;
+    background:var(--card);
+  }
+  a.chip:active{border-color:var(--accent); color:var(--accent)}
+  .facts{
+    display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--line);
+    border:1px solid var(--line); border-radius:16px; overflow:hidden; margin:0 0 44px;
+  }
+  @media (min-width:640px){ .facts{grid-template-columns:repeat(4,1fr)} }
+  .fact{background:var(--card); padding:16px 16px 14px}
+  .fact b{display:block; font-family:"Newsreader",Georgia,serif; font-size:26px; font-weight:600; line-height:1.1}
+  .fact span{color:var(--muted); font-size:13px; line-height:1.4; display:block; margin-top:4px}
+  section{padding:30px 0 6px; border-top:1px solid var(--line); scroll-margin-top:16px}
+  .kicker{font-size:12px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); margin:0 0 6px}
+  h2{font-family:"Newsreader",Georgia,serif; font-weight:500; font-size:clamp(28px,7vw,38px); line-height:1.15; margin:0 0 14px}
+  p{margin:0 0 14px; max-width:38em}
+  .serif{font-family:"Newsreader",Georgia,serif; font-size:19px; line-height:1.6}
+  .quote{
+    background:var(--quote-bg); color:var(--quote-ink); border-radius:18px;
+    padding:24px 22px; margin:20px 0;
+  }
+  .quote p{font-family:"Newsreader",Georgia,serif; font-style:italic; font-size:22px; line-height:1.45; margin:0}
+  .quote small{display:block; margin-top:12px; font-size:13px; opacity:.75; letter-spacing:.02em}
+  .words{display:grid; gap:12px; margin:18px 0 6px}
+  @media (min-width:640px){ .words{grid-template-columns:repeat(3,1fr)} }
+  .word{background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px}
+  .word b{font-family:"Newsreader",Georgia,serif; font-style:italic; font-size:24px; font-weight:500; display:block; margin-bottom:6px}
+  .word span{color:var(--muted); font-size:14px; line-height:1.55; display:block}
+  .dm{display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 4px}
+  .dm span{
+    background:var(--accent-soft); color:var(--ink); border-radius:18px 18px 18px 4px;
+    padding:9px 15px; font-size:15px; font-weight:500;
+  }
+  .bars{margin:20px 0 8px; display:grid; gap:12px}
+  .bar-row{display:grid; grid-template-columns:64px 1fr; gap:12px; align-items:center}
+  .bar-row label{font-size:14px; font-weight:600; text-align:right; font-variant-numeric:tabular-nums}
+  .track{height:14px; background:var(--bar-soft); border-radius:999px; overflow:hidden}
+  .fill{height:100%; background:var(--bar); border-radius:999px}
+  .bars-note{color:var(--muted); font-size:14px}
+  .timeline{list-style:none; margin:20px 0 8px; padding:0; position:relative}
+  .timeline::before{content:""; position:absolute; left:7px; top:8px; bottom:8px; width:1px; background:var(--line)}
+  .timeline li{position:relative; padding:0 0 22px 34px}
+  .timeline li::before{
+    content:""; position:absolute; left:0; top:7px; width:15px; height:15px; border-radius:50%;
+    background:var(--bg); border:2px solid var(--accent);
+  }
+  .timeline li.plan::before{border-style:dashed; background:transparent}
+  .when{font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--accent)}
+  .timeline p{margin:3px 0 0}
+  .now{
+    background:var(--card); border:1px solid var(--line); border-radius:20px;
+    padding:24px 22px; margin:20px 0;
+  }
+  .now h3{font-family:"Newsreader",Georgia,serif; font-weight:500; font-size:24px; margin:0 0 10px}
+  .copyrow{display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-top:16px}
+  .msg{
+    font-family:"Newsreader",Georgia,serif; font-style:italic; font-size:20px;
+    background:var(--accent-soft); border-radius:18px 18px 4px 18px; padding:10px 16px;
+  }
+  button.copy{
+    appearance:none; border:1px solid var(--accent); background:transparent; color:var(--accent);
+    font:inherit; font-size:14px; font-weight:600; border-radius:999px; padding:10px 18px; cursor:pointer;
+  }
+  button.copy:active{background:var(--accent); color:var(--bg)}
+  .diary-note{
+    font-family:"Newsreader",Georgia,serif; font-style:italic; font-size:19px;
+    line-height:1.55; color:var(--muted); margin:18px 0 4px; max-width:34em;
+  }
+  .doubts{margin:8px 0 4px}
+  .doubt{padding:24px 0 20px; border-bottom:1px dashed var(--line)}
+  .doubt:first-child{padding-top:10px}
+  .doubt:last-child{border-bottom:none; padding-bottom:6px}
+  .doubt h3{
+    font-family:"Newsreader",Georgia,serif; font-style:italic; font-weight:500;
+    font-size:clamp(25px,6.4vw,32px); line-height:1.25; margin:0 0 10px; max-width:22em;
+  }
+  .doubt p{margin:0 0 10px}
+  .doubt .know{color:var(--muted); font-size:15px; margin:0}
+  .doubt .know b{
+    color:var(--accent); font-size:11px; font-weight:700;
+    letter-spacing:.13em; text-transform:uppercase; margin-right:8px;
+  }
+  .unknown{list-style:none; padding:0; margin:16px 0}
+  .unknown li{
+    padding:14px 0; border-bottom:1px dashed var(--line);
+    font-family:"Newsreader",Georgia,serif; font-size:20px; font-style:italic;
+  }
+  .unknown li:last-child{border-bottom:none}
+  footer{border-top:1px solid var(--line); margin-top:44px; padding-top:26px; color:var(--muted); font-size:14px}
+  footer .serif{color:var(--ink)}
+  .reveal{opacity:1}
+</style>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+<main class="wrap">
+
+  <p class="meta"><span class="dot" aria-hidden="true"></span> Meu diário · madrugada de 25 de dezembro de 2026 · pra reler quando a ansiedade apertar</p>
+  <h1>Sobre o <em>Gabriel</em></h1>
+  <p class="lead">Ele prefere dizer as coisas <strong>pessoalmente</strong>. Na mensagem ele é curto. Pessoalmente ele é outro. Se eu medir ele pela DM, eu meço pelo canal errado.</p>
+  <p class="sub">Escrevi isto pra mim porque, de cabeça, no meio da espera, eu distorço tudo. Aqui tá o que aconteceu, do jeito que aconteceu. E tá também o que eu sinto e me pergunto, que nem sempre é a mesma coisa. As duas partes são verdade.</p>
+
+  <nav class="chips" aria-label="Ir para uma parte">
+    <a class="chip" href="#quem">Quem ele é</a>
+    <a class="chip" href="#comeco">Como a gente se conheceu</a>
+    <a class="chip" href="#passado">O passado dele</a>
+    <a class="chip" href="#padrao">O nosso padrão</a>
+    <a class="chip" href="#falta">O que falta</a>
+    <a class="chip" href="#agora">Agora</a>
+    <a class="chip" href="#duvidas">O que eu me pergunto</a>
+    <a class="chip" href="#linha">Linha do tempo</a>
+  </nav>
+
+  <div class="facts" aria-label="Resumo rápido">
+    <div class="fact"><b>30 anos</b><span>Gabriel C. Santana, de Ijuí</span></div>
+    <div class="fact"><b>desde 2023</b><span>a gente se conhece e se vê de tempos em tempos</span></div>
+    <div class="fact"><b>~6 vezes</b><span>eu já fui à casa dele</span></div>
+    <div class="fact"><b>11 dias</b><span>desde a última mensagem dele, em 14 de dez</span></div>
+  </div>
+
+  <section id="quem" class="reveal">
+    <p class="kicker">01</p>
+    <h2>Quem ele é</h2>
+    <p class="serif">Gabriel C. Santana, 30 anos, de Ijuí. O Instagram dele é público, de viagens, principalmente pela América do Sul. Na bio tem engenharia e marketing digital. Ele tem um projeto de comer frutas vermelhas em 20 países.</p>
+    <p>Ele treina na academia e tem piscina atrás de casa. Eu já fui à casa dele umas seis vezes.</p>
+    <p class="diary-note">Eu sei a bio dele de cor. Não sei o que o “C.” significa. É esse o nível: sei tudo do perfil, quase nada da vida. E mesmo assim eu sinto o que eu sinto.</p>
+  </section>
+
+  <section id="comeco" class="reveal">
+    <p class="kicker">02</p>
+    <h2>Como a gente se conheceu</h2>
+    <p>Eu conheci o Gabriel pelo Grindr em 2023. Mandei uma foto falsa, de um cara menos bonito. Quando ele me viu pessoalmente, disse que ficou aliviado. Eu era mais bonito do que na foto. E ele gostou de mim.</p>
+    <div class="quote">
+      <p>Ele gostou de mim quando me viu. Não da foto. De mim.</p>
+      <small>O começo, do jeito que eu lembro</small>
+    </div>
+  </section>
+
+  <section id="passado" class="reveal">
+    <p class="kicker">03</p>
+    <h2>O passado dele</h2>
+    <p>Em 2019, ele teve um relacionamento que começou no Grindr e machucou muito ele. Uma foto postada e marcada no Instagram fez a família dele descobrir. Depois o menino voltou pra Ijuí já em outro relacionamento. O Gabriel tinha sido fiel o ano inteiro.</p>
+    <p>Esse ex era meu vizinho gay do apartamento ao lado. A gente só trocava “bom dia”. Eu só percebi a ligação depois.</p>
+    <p class="serif">Eu acho que é por isso que ele toma tanto cuidado. Não parece frieza. Ele já foi exposto uma vez e aprendeu a se proteger.</p>
+  </section>
+
+  <section id="padrao" class="reveal">
+    <p class="kicker">04</p>
+    <h2>O nosso padrão</h2>
+    <p>A gente se encontra desde 2023. Geralmente na casa dele ou no estacionamento escuro da ExpoIjuí. Quando eu estava em Santa Maria, ele vivia dizendo que iria até lá pra gente tentar algo num motel. Mas nunca foi. Quando eu voltei, a gente voltou a se ver com frequência.</p>
+    <p>Na DM, ele é curto e logístico:</p>
+    <div class="dm" aria-label="Frases típicas dele na DM">
+      <span>e aí</span><span>quando pode</span><span>saindo de casa</span>
+    </div>
+    <p style="margin-top:18px">E some por dias. Esses foram os silêncios que ficaram registrados nas nossas conversas:</p>
+    <div class="bars" role="img" aria-label="Silêncios dele na DM: 35 dias, 12 dias, 10 dias e 9 dias">
+      <div class="bar-row"><label>35 dias</label><div class="track"><div class="fill" style="width:100%"></div></div></div>
+      <div class="bar-row"><label>12 dias</label><div class="track"><div class="fill" style="width:34%"></div></div></div>
+      <div class="bar-row"><label>10 dias</label><div class="track"><div class="fill" style="width:29%"></div></div></div>
+      <div class="bar-row"><label>9 dias</label><div class="track"><div class="fill" style="width:26%"></div></div></div>
+    </div>
+    <p class="bars-note">O maior foi de 19 de agosto a 23 de setembro. Depois ele voltou chamando, como se nada tivesse acontecido. Ele sempre voltou. Eu conto os dias. Ele, provavelmente, não conta. Essa é a parte que dói e que eu não conto pra ninguém.</p>
+    <p class="serif">Pessoalmente ele é outro. Ele me conta as coisas e lembra de detalhes meus. Em agosto de 2024, me achou “bem fortinho”. Em julho de 2026, me chamou de “gato”. Em outubro de 2026, ofereceu um encontro sem o fetiche, do meu jeito. E ele planeja me levar pra casa dele em janeiro de 2027, quando os pais estiverem viajando.</p>
+  </section>
+
+  <section id="falta" class="reveal">
+    <p class="kicker">05</p>
+    <h2>O que falta</h2>
+    <p>A gente nunca se beijou. Uma vez ele disse que a gente podia tentar. Eu sinto falta de um beijinho de despedida. Também tenho vergonha de me expressar em palavras com ele. A gente é bem íntimo, mas não em palavras.</p>
+    <div class="words">
+      <div class="word"><b>“meu boy”</b><span>Ele me chamou assim uma vez, faz tempo. Nunca repetiu. Eu nunca esqueci.</span></div>
+      <div class="word"><b>“amigo”</b><span>No feliz ano novo do ano passado. Foi a palavra que me frustrou.</span></div>
+      <div class="word"><b>“gato”</b><span>Em julho de 2026, na nossa conversa. Foi a palavra que ficou.</span></div>
+    </div>
+    <p class="diary-note">Eu queria um beijinho de despedida. Só isso. Nem sei por que uma coisa tão pequena é tão difícil de pedir. Talvez porque, se eu pedir e ele disser não, eu vou ter que encarar o que a gente é. E eu prefiro não saber do que saber isso.</p>
+  </section>
+
+  <section id="agora" class="reveal">
+    <p class="kicker">06</p>
+    <h2>Agora — dezembro de 2026</h2>
+    <div class="now">
+      <h3>Do alívio de 23 à madrugada de Natal</h3>
+      <p>Nosso último encontro foi em <strong>14 de dezembro</strong>. A última mensagem dele na DM segue sendo daquele dia, às <strong>20h30</strong>: “Saindo de casa”. Já são <strong>11 dias</strong>. Depois ele entrou de férias.</p>
+      <p>Ele já tinha me contado <strong>pessoalmente</strong>, naquele encontro, que viajaria no fim do ano. Em <strong>23 de dezembro</strong>, ele postou um story viajando de ônibus da Reunidas, com “Dias de Luta” do Ira! em versão acústica:</p>
+      <div class="quote" style="margin:16px 0">
+        <p>“Quem me conhece sabe que eu não ia terminar o ano quieto em casa 🔥”</p>
+        <small>Story dele, 23 de dezembro de 2026</small>
+      </div>
+      <p>Eu dei coração e senti alívio. Ele não sumiu sem avisar. Ele avisou do jeito dele. Pessoalmente. Na mesma noite, eu fiquei me perguntando por que ele não tinha visualizado os meus stories naquele dia.</p>
+      <p>Em <strong>24 de dezembro</strong>, ele postou outro story: campo, rodovia, “Ordinary World” do Duran Duran e um texto sobre relevar, perdoar, evitar conflitos e aproveitar quem está por perto. Eu não dei coração. Fiquei com medo de aquele “perdoar” ser ele tentando me perdoar — pelo anel, pela Elaine. Não tenho certeza de nada. Pode ser só uma reflexão genérica de fim de ano. Mas eu li como se fosse pra mim, porque é assim que a minha cabeça funciona quando eu tô esperando.</p>
+      <p>Na madrugada de <strong>25 de dezembro, às 00h30</strong>, eu vi que ele visualizou <strong>um só</strong> story meu e pulou os outros. ;-; O que ele viu era o meme: “2026 tá quase acabando, como foi seu ano?” — com a minha legenda: “não sei se foi bom ou se foi ruim”. Ele passou pela minha porta, espiou um, e foi embora. Não é o vácuo dos outros dias. Também não é ele ficando.</p>
+      <div class="copyrow">
+        <span class="msg" id="natal">feliz natal pra ti 🎄</span>
+        <button class="copy" id="copyBtn" type="button">Copiar pra mandar hoje</button>
+      </div>
+      <p class="bars-note" id="copyNote" style="margin:10px 0 0">Hoje, 25 de dezembro, é o dia de mandar. Curto e direto, do meu jeito.</p>
+    </div>
+  </section>
+
+  <section id="duvidas" class="reveal">
+    <p class="kicker">07</p>
+    <h2>O que eu me pergunto</h2>
+    <p class="serif">Isto aqui não é fato. É a minha cabeça de madrugada, depois de olhar a lista de quem viu meus stories pela décima vez. Escrevo pra tirar de dentro, não porque eu tenha resposta.</p>
+    <div class="doubts">
+      <article class="doubt">
+        <h3>Ele visualizou um só e pulou os outros. Por quê?</h3>
+        <p>No dia 23, ele não tinha visualizado os meus, e eu fiquei me perguntando o porquê a noite inteira. Na madrugada de Natal, às 00h30, ele visualizou um só e pulou o resto. E o um que ele viu era justamente o “2026 tá quase acabando, como foi seu ano?” com o meu “não sei se foi bom ou se foi ruim”. Será que ele desistiu de mim? Ou só tá viajando, vivendo as férias dele, e story é a última coisa na cabeça dele? Eu sei que ele prefere dizer as coisas pessoalmente. Eu sei que ele já ficou 35 dias sem mandar mensagem e voltou chamando. Mas saber não impede de doer.</p>
+        <p class="know"><b>O que eu sei</b>Ele me avisou da viagem pessoalmente, no dia 14, e na véspera de Natal ele abriu meus stories. Ele não sumiu sem avisar. O resto é a ansiedade falando.</p>
+      </article>
+      <article class="doubt">
+        <h3>Aquele “perdoar” era pra mim?</h3>
+        <p>No dia 24, o story dele falava de relevar, perdoar, evitar conflitos e aproveitar quem está por perto, com “Ordinary World” tocando. Eu não dei coração. Fiquei com medo de o “perdoar” ser ele tentando me perdoar — pelo anel que rolou do meu bolso, pela Elaine, pelo que eu nunca contei. Ou será que é só o texto que todo mundo posta no fim do ano, e eu tô lendo o meu nome onde não tem nome nenhum?</p>
+        <p class="know"><b>O que eu sei</b>Nada. Não tenho certeza de nada. Pode ser só reflexão genérica de fim de ano — e o medo é meu.</p>
+      </article>
+      <article class="doubt">
+        <h3>Será que um dia ele vai me chamar de namorado?</h3>
+        <p>Uma vez ele me chamou de “meu boy” e nunca mais repetiu. No feliz ano novo ele me chamou de “amigo” e eu fiquei remoendo aquela palavra por dias. Eu queria poder chamar ele de namorado sem medo. Queria que tivesse um nome, pra eu parar de inventar nome sozinho na minha cabeça.</p>
+        <p class="know"><b>O que eu sei</b>Ele nunca prometeu nome nenhum. Quem tá esperando o nome sou eu.</p>
+      </article>
+      <article class="doubt">
+        <h3>Será que ele sabe da Elaine?</h3>
+        <p>O anel rolou do meu bolso na casa dele e ele não perguntou nada. Será que ele não viu? Será que viu, entendeu, e escolheu não perguntar? Ou será que ele sabe e tá só esperando eu contar? Eu não sei. E essa dúvida me persegue porque, se ele descobrir por outro caminho, eu vou ser a decepção que ele tanto tenta evitar desde 2019.</p>
+        <p class="know"><b>O que eu sei</b>Ele não perguntou nada. Só isso. O resto eu imagino.</p>
+      </article>
+      <article class="doubt">
+        <h3>Por que a gente nunca se beijou em três anos?</h3>
+        <p>Três anos. Uma vez ele disse que a gente podia tentar, e a gente nunca tentou. Será que beijo, pra ele, é o que transforma isso em outra coisa, e é justamente essa outra coisa que ele não quer? Ou será que ele só tá esperando eu pedir, do mesmo jeito que eu tô esperando ele oferecer?</p>
+        <p class="know"><b>O que eu sei</b>Eu tenho vergonha de pedir. Isso, pelo menos, é meu.</p>
+      </article>
+      <article class="doubt">
+        <h3>Eu sou muito emocionado?</h3>
+        <p>Ele fica dias sem mandar mensagem e eu conto os dias. Ele posta um story e eu fico conferindo se ele viu o meu. Ele me chama de “gato” uma vez e eu guardo a palavra por meses. Talvez eu sinta mais do que ele. Ou talvez eu só sinta em voz alta, aqui, onde ninguém vê — e ele sinta do jeito dele, pessoalmente, sem deixar registro.</p>
+        <p class="know"><b>O que eu sei</b>Sentir muito não me faz errado. Só me faz cansado, às vezes.</p>
+      </article>
+    </div>
+    <p class="diary-note">Nenhuma dessas perguntas tem resposta hoje. Talvez um dia eu tenha coragem de fazer pelo menos uma delas pra ele, olhando pra ele, que é o jeito dele de conversar. Por enquanto, elas ficam aqui, comigo.</p>
+  </section>
+
+  <section id="linha" class="reveal">
+    <p class="kicker">08</p>
+    <h2>Linha do tempo</h2>
+    <ul class="timeline">
+      <li><span class="when">2019</span><p>O relacionamento que machucou o Gabriel. A foto marcada, a família descobrindo e a traição depois de um ano fiel.</p></li>
+      <li><span class="when">2023</span><p>Eu conheci o Gabriel pelo Grindr. Mandei uma foto falsa. Ele ficou aliviado quando me viu e disse que gostou de mim.</p></li>
+      <li><span class="when">Santa Maria</span><p>Ele dizia que iria me ver lá, num motel. Nunca foi. Eu voltei, e a gente voltou a se ver.</p></li>
+      <li><span class="when">Agosto de 2024</span><p>Um mês depois da minha volta, ele me achou “bem fortinho”. Ele lembra de mim nos detalhes.</p></li>
+      <li><span class="when">Julho de 2026</span><p>Ele me chamou de “gato” na conversa.</p></li>
+      <li><span class="when">Outubro de 2026</span><p>Ele me ofereceu um encontro sem o fetiche, se for o caso. Cuidado, do jeito dele.</p></li>
+      <li><span class="when">14 de dezembro de 2026</span><p>Nosso último encontro. Ele me contou pessoalmente da viagem de fim de ano. Às 20h30, mandou: “Saindo de casa”.</p></li>
+      <li><span class="when">23 de dezembro de 2026</span><p>Ele postou um story viajando de ônibus da Reunidas, com Ira! acústico: “Quem me conhece sabe que eu não ia terminar o ano quieto em casa 🔥”. Eu dei coração e senti alívio — ele já tinha me contado a viagem pessoalmente, no dia 14. Na mesma noite, me perguntei por que ele não tinha visualizado meus stories.</p></li>
+      <li><span class="when">24 de dezembro de 2026</span><p>Story dele de campo e rodovia, com “Ordinary World” do Duran Duran e um texto sobre relevar, perdoar, evitar conflitos e aproveitar quem está por perto. Eu não dei coração, com medo de o “perdoar” ser ele tentando me perdoar. Sem certeza — pode ser só reflexão de fim de ano.</p></li>
+      <li><span class="when">25 de dezembro de 2026 · 00h30</span><p>Ele visualizou um só story meu e pulou os outros. O que ele viu: “2026 tá quase acabando, como foi seu ano?” — “não sei se foi bom ou se foi ruim”. A última mensagem dele na DM segue sendo “Saindo de casa”, do dia 14. Onze dias.</p></li>
+      <li class="plan"><span class="when">25 de dezembro de 2026 · hoje</span><p>Mandar “feliz natal pra ti 🎄”.</p></li>
+      <li class="plan"><span class="when">Janeiro de 2027 · plano dele</span><p>Me levar pra casa dele, quando os pais estiverem viajando.</p></li>
+    </ul>
+  </section>
+
+  <section class="reveal">
+    <p class="kicker">09</p>
+    <h2>O que eu não sei</h2>
+    <ul class="unknown">
+      <li>O que ele sente de verdade?</li>
+      <li>O que significa o “C.” do nome dele?</li>
+      <li>Quem é a família dele?</li>
+    </ul>
+    <p class="serif">Isso só ele pode me contar. Pessoalmente, que é o jeito dele de dizer as coisas.</p>
+  </section>
+
+  <footer>
+    <p class="serif">Quando bater a dúvida, eu preciso reler isto antes de medir o silêncio. Ele some na DM e aparece na vida real. Foi assim desde 2023. E eu continuo aqui, contando os dias e esperando ele voltar chamando. Também foi assim desde 2023.</p>
+    <p>Comecei a escrever pra mim na noite de 23 de dezembro de 2026 e atualizei na madrugada de Natal, dia 25. Ninguém precisa ler isto além de mim.</p>
+  </footer>
+
+</main>
+<script>
+  (function(){
+    var bar = document.getElementById('progress');
+    function onScroll(){
+      var h = document.documentElement;
+      var max = h.scrollHeight - h.clientHeight;
+      bar.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
+    }
+    document.addEventListener('scroll', onScroll, {passive:true});
+    onScroll();
+
+    var els = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+        });
+      }, {threshold: 0.08});
+      els.forEach(function(el){ io.observe(el); });
+    } else {
+      els.forEach(function(el){ el.classList.add('in'); });
+    }
+
+    var btn = document.getElementById('copyBtn');
+    var note = document.getElementById('copyNote');
+    btn.addEventListener('click', function(){
+      var text = document.getElementById('natal').textContent.trim();
+      function done(){ note.textContent = 'Copiei. Agora é só colar na DM dele hoje.'; btn.textContent = 'Copiado ✓'; }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done).catch(function(){
+          note.textContent = 'Não consegui copiar aqui — a mensagem é: ' + text;
+        });
+      } else {
+        note.textContent = 'A mensagem é: ' + text;
+      }
+    });
+  })();
+</script>
+</body>
+</html>
