@@ -38,6 +38,7 @@ const linkstwentytwentyfour = document.getElementById("linksScripted").innerHTML
 
 
 
+<div class="link-item"><a href="https://fmhy.net/video"/>Arquivos diversos filmes, livros, música/</a><p class="date">dec 25, 2026 </p> <hr> </div>
 <div class="link-item"><a href="https://www.tokyvideo.com/br/video/questao-de-tempo-2013-dublado"/>Questão de Tempo (2013)/</a><p class="date">dec 25, 2026 </p> <hr> </div>
 <div class="link-item"><a href="https://www.tokyvideo.com/br/video/terror-drama-jogo-perigoso"/>Jogo Perigoso (Gerald's Game)/</a><p class="date">dec 22, 2026 </p> <hr> </div>
 <div class="link-item"><a href="http://www.609radio.site/page/2026/dez/perfil.html"/>guilherme_2k5 instagram secreto/</a><p class="date">dec 22, 2026 </p> <hr> </div>
