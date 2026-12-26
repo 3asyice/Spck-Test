@@ -37,6 +37,7 @@ const linkstwentytwentyfour = document.getElementById("linksScripted").innerHTML
 
 
 
+<div class="link-item"><a href="https://youtu.be/ziQCd6XntX8?is=xXb8YR_prtCDw87m"/>Gravity Falls season 1 full episodes/</a><p class="date">dec 26, 2026 </p> <hr> </div>
 <div class="link-item"><a href="https://web.nxsha.app/watch/movie/1003596"/>vingadores: doutor destino/</a><p class="date">dec 25, 2026 </p> <hr> </div>
 <div class="link-item"><a href="https://fmhy.net/video"/>Arquivos diversos filmes, livros, música/</a><p class="date">dec 25, 2026 </p> <hr> </div>
 <div class="link-item"><a href="https://www.tokyvideo.com/br/video/questao-de-tempo-2013-dublado"/>Questão de Tempo (2013)/</a><p class="date">dec 25, 2026 </p> <hr> </div>
