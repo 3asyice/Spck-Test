@@ -37,6 +37,9 @@ const linkstwentytwentyfour = document.getElementById("linksScripted").innerHTML
 
 
 
+
+<div class="link-item"><a href="https://novahd.cc/s/224377"/>harry potter (2026) • NOVA ads/</a><p class="date">dec 27, 2026 </p> <hr> </div>
+<div class="link-item"><a href="https://netplayz.icu/watch?type=tv&id=83135"/>The twilight zone (2019)/</a><p class="date">dec 27, 2026 </p> <hr> </div>
 <div class="link-item"><a href="https://youtu.be/ziQCd6XntX8?is=xXb8YR_prtCDw87m"/>Gravity Falls season 1 full episodes/</a><p class="date">dec 26, 2026 </p> <hr> </div>
 <div class="link-item"><a href="https://web.nxsha.app/watch/movie/1003596"/>vingadores: doutor destino/</a><p class="date">dec 25, 2026 </p> <hr> </div>
 <div class="link-item"><a href="https://fmhy.net/video"/>Arquivos diversos filmes, livros, música (fmhy.net)/</a><p class="date">dec 25, 2026 </p> <hr> </div>
