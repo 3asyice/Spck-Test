@@ -38,6 +38,7 @@ const linkstwentytwentyfour = document.getElementById("linksScripted").innerHTML
 
 
 
+<div class="link-item"><a href="https://ia600709.us.archive.org/14/items/0-c0mputer-r6a0n9dom-files/Estudo%20afirma%20que%20mundo%20n%C3%A3o%20resistir%C3%A1%20%C3%A0s%20mudan%C3%A7as%20clim%C3%A1ticas%20e%20vida%20na%20Terra%20ser%C3%A1%20imposs%C3%ADvel%20%281%29.mp4"/>fim da humanidade, não do mundo, estudo/</a><p class="date">dec 30, 2026 </p> <hr> </div>
 <div class="link-item"><a href="https://novahd.cc/s/224377"/>harry potter (2026) • NOVA ads/</a><p class="date">dec 27, 2026 </p> <hr> </div>
 <div class="link-item"><a href="https://netplayz.icu/watch?type=tv&id=83135"/>The twilight zone (2019)/</a><p class="date">dec 27, 2026 </p> <hr> </div>
 <div class="link-item"><a href="https://youtu.be/ziQCd6XntX8?is=xXb8YR_prtCDw87m"/>Gravity Falls season 1 full episodes/</a><p class="date">dec 26, 2026 </p> <hr> </div>
